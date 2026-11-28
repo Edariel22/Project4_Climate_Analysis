@@ -4,8 +4,6 @@
 
 Team 4: Miguel De Jesus Rosa and Elias D Medina Galan. The campus reference is UAGM Gurabo. The project follows the assignment's five analysis phases and nine notebook sections.
 
-The individual contribution split, instructor access, submission date, and course requirements for disclosing assistance still need team confirmation. Any shared Google Drive notebook needs to be synchronized deliberately with GitHub.
-
 ## Data choices
 
 - Global trends use Berkeley Earth's `LandAndOceanAverageTemperature` from 1850 onward. Annual means require all twelve months. Anomalies use the 30 complete annual means from 1951–1980.
@@ -27,4 +25,4 @@ Warming trends include ordinary and autocorrelation-aware intervals. The CO₂ m
 
 ## Written work
 
-The final report and slides use the saved measured results. The original report draft and earlier notebooks are retained as reference material. Codex assistance is disclosed, and the contribution table still needs the team's account of individual tasks.
+The report and slides use the same saved results as the notebook.

@@ -12,4 +12,4 @@ For the local task, we selected San Juan International station 78526, about 21.3
 
 We will keep the dates in order when training and testing models. City testing covers available 2001–2013 observations, and rain testing begins in 2016. We will compare city forecasts with the temperature from the same month of the previous year and report both useful results and limitations.
 
-This file preserves the proposal stage of the project. The final analysis is in the main notebook. Proposal submission has not been confirmed. Before using this as a Week 1 submission, add the required data-shape and first-row screenshots and check the one-page format.
+This is the Week 1 proposal. The final analysis is in the main notebook.

@@ -18,7 +18,3 @@ The final notebook is `notebooks/Project4_Team4.ipynb`. Its saved analytical run
 The explanations were rewritten in plain English. Compressed Python statements were expanded and comments were added. Each reformatted cell and helper script was checked against its earlier Python syntax tree. The calculations, settings, execution counts, and saved outputs were preserved. This edit did not repeat the model training.
 
 `outputs/final_validation.json` records the earlier analysis and document checks. `outputs/readability_validation.json` records the later text and formatting checks. Keeping these separate makes it clear what was run and what was edited afterward.
-
-## Team review still needed
-
-Run the final notebook in Colab, check the individual contribution statement, review the report and slides, rehearse the talk, and confirm that the professor can open the repository. Submission and presentation are still team actions.

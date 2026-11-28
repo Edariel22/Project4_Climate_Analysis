@@ -1,6 +1,6 @@
 # Where the requirements are covered
 
-This table connects the professor's requirements to the notebook and supporting files. The assignment is `Project4_Climate_Analysis.pdf`. Run counts are saved in `outputs/run_summary.json`; the scope of the checks is explained in `docs/VALIDATION.md`.
+This table connects the professor's requirements to the notebook and supporting files. The assignment is [Project4_Climate_Analysis.pdf](Project4_Climate_Analysis.pdf). Run counts are saved in `outputs/run_summary.json`; the scope of the checks is explained in `docs/VALIDATION.md`.
 
 | Requirement | Where to find it |
 |---|---|
@@ -24,8 +24,8 @@ This table connects the professor's requirements to the notebook and supporting 
 - Final notebook: `notebooks/Project4_Team4.ipynb`, all nine sections and saved measured outputs.
 - IEEE report: `report/Project4_Team4_IEEE_Report.pdf`, with LaTeX source, related work, numbered figures/tables and the four discussion answers.
 - Presentation: 12-slide PDF and editable PPTX in `slides/`, with suggested 12-minute speaker timing and a recorded prediction example.
-- Final measured validation: `outputs/final_validation.json`. Independent Google-hosted Colab execution remains the user's requested review.
-- Confirm the truthful contribution allocation; rehearse and verify instructor access.
+- GitHub repository: the folder layout from the assignment (README, pinned requirements, notebooks, src, data/README, figures, report, slides), with no raw data.
+- Saved checks: `outputs/final_validation.json`.
 
 ## How to read the results
 

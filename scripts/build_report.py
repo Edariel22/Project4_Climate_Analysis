@@ -14,8 +14,7 @@ O = R / "outputs/phase1"
 D = R / "report"
 F = D / "figures"
 F.mkdir(exist_ok=True)
-for p in (R / "figures").glob("*.png"):
-    shutil.copy2(p, F / p.name)
+PNG = R / "figures"  # source PNGs stay in the shared figures/ folder
 facts = json.loads((R / "outputs/report_facts.json").read_text())
 old = {
     "mean_cv_selected_city_MAE": 0.855,
@@ -282,7 +281,7 @@ for names, name, shape in [
             zip([(0, 252), (432, 252), (0, 0), (432, 0)], names)
         ):
             c.drawImage(
-                ImageReader(str(F / file)),
+                ImageReader(str(PNG / file)),
                 x + 8,
                 y + 14,
                 width=416,
@@ -298,7 +297,7 @@ for names, name, shape in [
         continue
     fig, axs = plt.subplots(*shape, figsize=(12, 7 if shape == (2, 2) else 4))
     for i, (ax, file) in enumerate(zip(np.ravel(axs), names)):
-        ax.imshow(plt.imread(F / file))
+        ax.imshow(plt.imread(PNG / file))
         ax.axis("off")
         ax.set_title(f"({chr(97+i)})", loc="left", fontsize=10)
     fig.tight_layout()
@@ -309,7 +308,7 @@ for file, name in [
     ("phase5_feature_importance.png", "importance_compact.pdf"),
 ]:
     fig, ax = plt.subplots(figsize=(12, 4))
-    ax.imshow(plt.imread(F / file))
+    ax.imshow(plt.imread(PNG / file))
     ax.axis("off")
     fig.tight_layout()
     fig.savefig(F / name, bbox_inches="tight")
@@ -480,19 +479,7 @@ s = s.replace(
 s = s.replace("[hidelinks]{hyperref}", "[hidelinks,hypertexnames=false]{hyperref}")
 s = s.replace("\\begin{figure}[H]", "\\begin{figure}[!tbp]")
 (D / "main.tex").write_text(s)
-# A complete auditable table set accompanies the compact manuscript tables.
-shutil.copytree(O, D / "evidence", dirs_exist_ok=True)
-for file in [
-    "source_manifest.json",
-    "tested_versions.json",
-    "report_facts.json",
-    "run_summary.json",
-    "clean_run_verification.json",
-    "slope_break_HAC.json",
-    "runtime_environment.json",
-]:
-    if (R / "outputs" / file).exists():
-        shutil.copy2(R / "outputs" / file, D / "evidence" / file)
+# The detailed tables behind the report stay in outputs/.
 print(
     "Manuscript rebuilt from",
     len(pd.read_csv(O / "master_model_comparison.csv")),

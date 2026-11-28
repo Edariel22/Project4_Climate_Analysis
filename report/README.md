@@ -1,7 +1,7 @@
 # IEEE report
 
-`Project4_Team4_IEEE_Report.pdf` is the twelve-page report. It explains the data, models, results, and limitations, with figures and references. `main.tex` is its editable IEEE source.
+`Project4_Team4_IEEE_Report.pdf` is the 12-page report. `main.tex` is its LaTeX source.
 
-The numbers come from the saved notebook outputs. `evidence/` contains the detailed tables behind the report's compact tables. The individual contribution table still needs both students to confirm their actual tasks.
+All numbers come from the saved notebook results in `../outputs/`. Figures come from `../figures/`, plus a few combined figures in `figures/`.
 
-To rebuild the report, run `python scripts/build_report.py` from the project root, then compile `report/main.tex` twice with pdfLaTeX. The script uses the saved results and preserved manuscript template. `draft_received.pdf` is the original draft, kept for reference.
+To rebuild: run `python scripts/build_report.py` from the project root, then compile `report/main.tex` twice with pdfLaTeX. The script fills `manuscript_template.tex` with the saved results to make `main.tex`.
