@@ -22,9 +22,9 @@ This table connects the professor's requirements to the notebook and supporting 
 ## Deliverables
 
 - Final notebook: `notebooks/Project4_Team4.ipynb`, all nine sections and saved measured outputs.
-- IEEE report: `report/Project4_Team4_IEEE_Report.pdf`, with LaTeX source, related work, numbered figures/tables and the four discussion answers.
+- IEEE report: to be added later.
 - Presentation: 12-slide PDF and editable PPTX in `slides/`, with suggested 12-minute speaker timing and a recorded prediction example.
-- GitHub repository: the folder layout from the assignment (README, pinned requirements, notebooks, src, data/README, figures, report, slides), with no raw data.
+- GitHub repository: the folder layout from the assignment (README, pinned requirements, notebooks, src, data/README, figures, slides), with no raw data.
 - Saved checks: `outputs/final_validation.json`.
 
 ## How to read the results

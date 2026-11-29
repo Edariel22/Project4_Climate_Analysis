@@ -15,7 +15,6 @@ We use historical climate and weather records to answer four questions:
 | File | What it is |
 |---|---|
 | [notebooks/Project4_Team4.ipynb](notebooks/Project4_Team4.ipynb) | The full analysis: code, plots, and saved results |
-| [report/Project4_Team4_IEEE_Report.pdf](report/Project4_Team4_IEEE_Report.pdf) | The written IEEE report |
 | [slides/Project4_Team4_Presentation.pdf](slides/Project4_Team4_Presentation.pdf) | The 12-slide presentation ([editable PowerPoint](slides/Project4_Team4_Presentation.pptx)) |
 | [outputs/phase1/master_model_comparison.csv](outputs/phase1/master_model_comparison.csv) | All 245 model results in one table |
 
@@ -55,12 +54,11 @@ requirements.txt   pinned package versions
 environment.yml    optional conda environment
 notebooks/         the final notebook
 src/               helper functions
-scripts/           data download, station check, report build, submission check
+scripts/           data download, station check, submission check
 tests/             unit tests for the helper functions
 data/README.md     data sources and download notes (no raw data)
-figures/           PNG figures used in the report and slides
+figures/           PNG figures from the notebook
 outputs/           saved result tables (outputs/phase1/ holds all five phases)
-report/            IEEE report PDF and LaTeX source
 slides/            presentation PDF and PowerPoint
 docs/              assignment, design choices, station choice, and checks
 ```
