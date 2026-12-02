@@ -16,6 +16,7 @@ We use historical climate and weather records to answer four questions:
 |---|---|
 | [notebooks/Project4_Team4.ipynb](notebooks/Project4_Team4.ipynb) | The full analysis: code, plots, and saved results |
 | [slides/Project4_Team4_Presentation.pdf](slides/Project4_Team4_Presentation.pdf) | The 12-slide presentation ([editable PowerPoint](slides/Project4_Team4_Presentation.pptx)) |
+| [poster/Project4_Poster.pdf](poster/Project4_Poster.pdf) | The final Engineering Day project board poster |
 | [outputs/phase1/master_model_comparison.csv](outputs/phase1/master_model_comparison.csv) | All 245 model results in one table |
 
 ## What we found
@@ -60,6 +61,7 @@ data/README.md     data sources and download notes (no raw data)
 figures/           PNG figures from the notebook
 outputs/           saved result tables (outputs/phase1/ holds all five phases)
 slides/            presentation PDF and PowerPoint
+poster/            final Engineering Day project board poster
 docs/              assignment, design choices, station choice, and checks
 ```
 
