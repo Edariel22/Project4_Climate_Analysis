@@ -1,7 +1,40 @@
-# Project 4: Machine Learning in Climate Analysis and Prediction
+# Climate Analysis & Prediction
 
-**Team 4** · Elias D. Medina Galan and Miguel De Jesus Rosa
-Introduction to Machine Learning with Python · UAGM Gurabo
+**Applied machine learning · Time-series forecasting · Statistical evaluation**
+
+A collaborative university research project investigating climate trends, temperature forecasting, climate-zone clustering and weather-event classification. The repository includes a reproducible Python/Jupyter workflow, saved model comparisons, a formal IEEE-style report and supporting validation records.
+
+**Team 4:** Elias D. Medina Galan and Miguel De Jesus Rosa · UAGM Gurabo · 2026
+
+## Results at a glance
+
+| Metric | Reported result |
+|---|---:|
+| Comparative result rows | 245 |
+| Forecast locations | 10 cities |
+| Mean selected 1-month forecast MAE | 0.855 °C |
+| Mean selected 12-month forecast MAE | 0.922 °C |
+| Mean 12-month MAE reduction vs. prior-year baseline | 21% |
+| Rain classification F1 | 0.640 |
+| Heat classification F1 | 0.493 |
+
+[Read the IEEE report](report/Project4_Team4_IEEE_Report.pdf) · [Explore the notebook](notebooks/Project4_Team4.ipynb) · [View validation evidence](docs/VALIDATION.md)
+
+## Engineering approach
+
+The analysis compares multiple regressors against a seasonal baseline, uses date-ordered evaluation for forecasting and event classification, and examines clustering agreement with reference climate categories. Forecast issue and target dates, model settings, data coverage and saved outputs support reproducibility. The project is collaborative coursework; the results are team findings, not claims of independently authored production ML software.
+
+The documented clean Windows run completed 27 notebook code cells. See the validation notes for the distinction between the original analysis, later execution and readability edits.
+
+Run the targeted synthetic-fixture checks from the repository root after installing dependencies:
+
+```sh
+python -m unittest discover -s tests
+```
+
+These checks cover selected baseline and coverage behavior, not all model training or scientific conclusions.
+
+## Research questions
 
 We use historical climate and weather records to answer four questions:
 
