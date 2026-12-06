@@ -1,6 +1,16 @@
 # What was checked
 
-The final notebook is `notebooks/Project4_Team4.ipynb`. Its saved analytical run completed all 27 code cells in a fresh in-process IPython session with no saved errors. A normal TCP Jupyter kernel could not start on that host, so this is not a claim that the notebook was run on Google's Colab runtime.
+The final notebook is [Project4_Team4.ipynb](../notebooks/Project4_Team4.ipynb). The original saved analysis and a later clean Windows verification are separate runs.
+
+## Completed clean Windows run
+
+Elias D. Medina Galan completed a clean end-to-end run on November 23, 2026, using Python 3.13.18 and the `climate-team4` Jupyter kernel. All 27 code cells executed in order without errors. The run took approximately 780 seconds. The main reported results matched the original analysis; the nonselected heat Gradient Boosting ROC-AUC differed by approximately 0.000013, and execution timings differed.
+
+The local verification record is `docs/LOCAL_RUN_VERIFICATION.json` in the team's working project; it is not included in this repository. The completed run is also described in the [final IEEE report](../report/Project4_Team4_IEEE_Report.pdf). The report tables retain the original run's scores and timings. This verification used a local Windows environment.
+
+## Original saved analysis
+
+The earlier analytical run completed all 27 code cells in a fresh in-process IPython session with no saved errors. A TCP Jupyter kernel could not start on that earlier host. [clean_run_verification.json](../outputs/clean_run_verification.json) records that earlier execution, not the later successful Windows Jupyter run.
 
 ## Model and data checks
 
